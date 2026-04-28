@@ -9,8 +9,6 @@ status: Active
 
 Admin and Learner User Management functionality for the NCBS system, including user creation, listing, and registration workflows.
 
-## Tasksx
-
 ### NCBS-172 - Learner Management User Creation
 
 **URL**: <https://skilllane.atlassian.net/browse/NCBS-172>
