@@ -71,7 +71,7 @@ Display learner users in a data table within the Learner Management menu.
 
 Display admin users in a data table within the Admin Management menu.
 
-- **New**: Tab labeled "จัดการผู้ดูแลระบบ" (Manage Administrators)
+- **Update**: Tab labeled "จัดการผู้ใช้งาน" → "จัดการผู้ดูแลระบบ" (Manage Administrators)
 - **New**: Role column (บทบาท)
 - **New**: Authentication Status column (ยืนยันตัวตน)
 - **Updated**: Account Status column wording (สถานะบัญชี)
