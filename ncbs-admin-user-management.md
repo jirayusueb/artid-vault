@@ -16,9 +16,12 @@ Admin and Learner User Management functionality for the NCBS system, including u
 Implement learner user creation and invitation flow in the Learner Management menu.
 
 - **New**: Confirmation popup before user creation
+
+![image.png](attachments/1777350257250-image.png)
+
 - **New**: User creation page
 
-![image.png](attachments/1777350257250-image.png)![image.png](attachments/1777350234600-image.png)
+![image.png](attachments/1777350234600-image.png)
 
 ### NCBS-170 - Admin Management User Creation
 
@@ -39,7 +42,7 @@ Central Administrator registration with validation and error handling.
 
 - **Bug Fix**: Validate invitation link expiration
 - **Bug Fix**: Match invitation citizenId with ThaiD user citizenId
-- **New**: Resend button with API integration
+- **New**: Resend button with API integration *** discus
 
 ![image.png](attachments/1777350956684-image.png)![image.png](attachments/1777349587233-image.png)
 
